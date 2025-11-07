@@ -1,30 +1,14 @@
-public class H2_main{
+public class H5 {
     public static void main(String[] args){
-        int i = 10;
-        int j = 2;
-        int k = 7;
-        int max = 20;
-        int min = 1;
-        if (i < j && i < k){
-            min = i;
+        int jahr = 2025;
+        boolean schalt = false;
+
+        if((jahr % 4 == 0 && jahr % 100 != 0) || jahr % 400 == 0){
+        schalt = true;    
         }
-        else if (j < i && j < k){
-            min = j;
+        else{
+            schalt = false;
         }
-        else {
-            min = k;
-        }
-        
-        if (i > j && i > k){
-            max = i;
+        System.out.println(schalt);
     }
-        else if (j > i && i > k){
-            max = j;
-        }
-        else {
-            max = k;
-        }
-        System.out.println(min);
-        System.out.println(max);
-}
 }

@@ -1,27 +1,33 @@
-public class H3_main {
+public class H6 {
     public static void main(String[] args){
-        int i = 1;
-        int j = 2;
-        int k = -10;
-
-        boolean A1 = i > j;
-        boolean A2 = i > 200;
-        boolean A3 = j > 100;
-
-        if(A1 == true && A2 == false && A3 == false){
-            k = 1;
+       int max = 5;
+       int fix = 2;
+       int wartend = 2;
+       boolean istVoll;
+       
+       if(fix < max && wartend > 0){
+        fix = fix + wartend;
+        if(fix > max){
+            fix = fix - max;
+            wartend = fix;
+            fix = max;
+            istVoll = true;
         }
-        else if (A1 == true && A2 == true && A3 == false){
-            k = 2;
-        }
-        else if (A1 == true && A2 == true && A3 == true){
-            k = 3;
-        }
-        else if (A1 == false && A2 == false && A3 == false){
-            k = 4;
+        else if(fix == max){
+            istVoll = true;
         }
         else{
+            istVoll = false;
         }
-        System.out.println(k);
+       }
+       else if(fix < max && wartend <= 0){
+        istVoll = false;
+       }
+       else{
+        istVoll = true;
+       }
+       System.out.println(fix);
+       System.out.println(wartend);
+       System.out.println(istVoll);
     }
 }
